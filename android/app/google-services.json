@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "299770847427",
+    "project_id": "workportal-97d27",
+    "storage_bucket": "workportal-97d27.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:299770847427:android:8bbcb1a4f59097646e0276",
+        "android_client_info": {
+          "package_name": "com.example.work_portal"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC1ALjerBZ_ztNzEhYd9ho6KHhzRHb0wqA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
